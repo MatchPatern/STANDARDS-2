@@ -1,6 +1,6 @@
 🎳2/2 PASTE
 🔗 🐙REPO📋STANDARD 75k Fetch
-https://github.com/MatchPatern/STANDARDS-2#readme
+https://github.com/MatchPatern/STANDARDS-2#readme https://github.com/MatchPatern/STANDARDS-1#readme 
 
 omes a build queue for the header rollout.
 - Output: "Header audit: 4 of 6 files opened have visible headers. BOOT.md still has invisible Quick Adds. COUNCIL-MANAGER.md still v2.9."
